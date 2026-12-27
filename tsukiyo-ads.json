@@ -1,0 +1,7 @@
+{
+  "dailyLimitsActive": true,
+  "goldBoost":    { "enabled": true, "dailyLimit": 4, "waitMinutes": 30 },
+  "freeGold":     { "enabled": true, "dailyLimit": 3, "waitMinutes": 40 },
+  "bossTime":     { "enabled": true, "dailyLimit": 2, "waitMinutes": 60 },
+  "interstitial": { "enabled": true, "firstAfterMinutes": 10, "everyMinutes": 7, "afterRewardedMinutes": 3, "perHour": 10, "dailyLimit": 40 }
+}
