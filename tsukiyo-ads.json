@@ -3,5 +3,6 @@
   "goldBoost":    { "enabled": true, "dailyLimit": 4, "waitMinutes": 2 },
   "freeGold":     { "enabled": true, "dailyLimit": 3, "waitMinutes": 2},
   "bossTime":     { "enabled": true, "dailyLimit": 2, "waitMinutes": 2 },
-  "interstitial": { "enabled": true, "everyReturns": 3 }
+  "interstitial": { "enabled": true, "everyReturns": 3 },
+  "updateWindow": { "enabled": false }
 }
